@@ -8,7 +8,8 @@ ENV NODE_ENV=production \
     DATA_DIR=/data
 
 # Perbarui seluruh paket sistem ke patch terbaru, lalu siapkan folder data.
-RUN apk upgrade --no-cache \
+RUN echo "os-refresh 2026-12-23" \
+ && apk upgrade --no-cache \
  && mkdir -p /data \
  && chown -R node:node /data
 
